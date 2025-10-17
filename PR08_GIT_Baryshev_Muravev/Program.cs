@@ -16,7 +16,7 @@ namespace PR08_GIT_Baryshev_Muravev
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new AuthForm());
         }
     }
 }
